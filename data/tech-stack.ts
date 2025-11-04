@@ -1,0 +1,117 @@
+export const techStack = [
+  {
+    name: "Python",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+    proficiency: "Expert",
+    description: "Versatile language for backend, data science, and machine learning",
+  },
+  {
+    name: "Java",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+    proficiency: "Advanced",
+    description: "Object-oriented programming for enterprise applications",
+  },
+  {
+    name: "C++",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg",
+    proficiency: "Advanced",
+    description: "High-performance programming for system-level applications",
+  },
+  {
+    name: "JavaScript",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+    proficiency: "Expert",
+    description: "Core language for web development with deep understanding of ES6+",
+  },
+  {
+    name: "React",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    proficiency: "Expert",
+    description: "Building modern web applications with React and its ecosystem",
+  },
+  {
+    name: "Node.js",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+    proficiency: "Advanced",
+    description: "Server-side JavaScript runtime for building scalable applications",
+  },
+  {
+    name: "Django",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg",
+    proficiency: "Advanced",
+    description: "Python web framework for rapid development and clean design",
+  },
+  {
+    name: "CSS",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+    proficiency: "Expert",
+    description: "Styling and layout for modern web applications",
+  },
+  {
+    name: "MySQL",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+    proficiency: "Advanced",
+    description: "Relational database management system for data storage",
+  },
+  {
+    name: "Linux",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg",
+    proficiency: "Advanced",
+    description: "Unix-like operating system for development and deployment",
+  },
+  {
+    name: "Git",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+    proficiency: "Expert",
+    description: "Version control and collaboration with Git",
+  },
+  {
+    name: "Amazon Web Services",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg",
+    proficiency: "Advanced",
+    description: "Cloud computing services including EC2, S3, and more",
+  },
+  {
+    name: "TensorFlow",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg",
+    proficiency: "Advanced",
+    description: "Machine learning framework for deep learning applications",
+  },
+  {
+    name: "PyTorch",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg",
+    proficiency: "Advanced",
+    description: "Deep learning framework with dynamic computation graphs",
+  },
+  {
+    name: "Scikit-learn",
+    icon: "https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg",
+    proficiency: "Advanced",
+    description: "Machine learning library for Python with simple and efficient tools",
+  },
+  {
+    name: "Matplotlib",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg",
+    proficiency: "Advanced",
+    description: "Plotting library for Python for creating static, animated, and interactive visualizations",
+  },
+  {
+    name: "Pandas",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg",
+    proficiency: "Expert",
+    description: "Data manipulation and analysis library for Python",
+  },
+  {
+    name: "LLaMA",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg",
+    proficiency: "Intermediate",
+    description: "Large Language Model for AI and natural language processing tasks",
+  },
+  {
+    name: "OpenCV",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg",
+    proficiency: "Intermediate",
+    description: "Computer vision library for image and video processing",
+  },
+]
+
